@@ -21,7 +21,7 @@ Direct marketing campaigns often suffer from low conversion rates and wasted pro
 ---
 
 ## 3. GitHub Repository Link
-* **Repository URL:** `https://github.com/vashugarg/bits-ml-assignment-customer-personality` *(Replace with your live GitHub repository URL after pushing)*
+* **Repository URL:** `https://github.com/Vashu-Garg/ml_assignment2_2026ct05045_bits.git` *(Replace with your live GitHub repository URL after pushing)*
 
 ### Repository Structure
 ```text
